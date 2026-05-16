@@ -2,174 +2,103 @@
 
 
 
-# **Dark souls 1 Weapon attack Rating Calculator**
+# Dark-Souls-1-Attack-Rating-Calculator
 
-# **Python based calculator for computing weapon damage in Dark souls 1 based on player stats (Strength Dexterity, Faith, Intelligence)**
+## Python based calculator for computing weapon damage in Dark souls 1 based on in game player stats
 
-# 
+## Features:
+- It combines base damage, scaling, weapon upgrades, elemental infusions and split damage types.
 
-# **Features:**
+- Implements stat soft caps with reduced scaling efficiency after level thresholds (40 and 60).
 
-# **It combines base damage, scaling, weapon upgrades, elemental infusions and split damage types.**
+- Unique and regular weapons upgrade levels are independent.
 
-# 
+- Web app that ranks the best weapons based on player stats.
 
-# **Implements stat soft caps with reduced scaling efficiency after level thresholds (40 and 60).**
+- Some weapons can not be infused or upgraded.
 
-# 
+- Ignores weapons that are not max level for realistic build options
 
-# **Unique and regular weapons upgrade levels are independent.**
+- Crystal infused weapons deal high damage but cannot be repaired once durability reaches zero, matching in-game mechanics.
 
-# 
+## Requirements:
+- Python 3.8+
+- streamlit
+- pandas
 
-# **Web app that ranks the best weapons based on player stats.**
+## Installation:
+- Clone repository: git clone
 
-# 
+- Navigate into project directory: cd ds1-weapon-calculator
 
-# **Some weapons can not be infused or upgraded.**
+- Ensure weapons.json, infusions.json sits in the data folder.
 
-# 
+## Run install of external libraries in terminal 
 
-# **Ignores weapons that are not max level for realistic build options**
+```bash
+python -m pip install -r requirements.txt
+```
 
-# 
+## Run the web app in terminal:
 
-# **Crystal infused weapons deal high damage but cannot be repaired once durability reaches zero, matching in-game mechanics.**
+```bash
+python -m streamlit run streamlit_app.py
+```
 
-# 
+## Usage:
+- Inside file: 'streamlit_app.py' run the webapp using "streamlit run streamlit_app.py" in terminal
 
-# **Requirements:**
+- Streamlit_app.py reads from calculator.py inside the core folder
 
-# **Python 3.8+**
+- The webapp will open up and ask for your build or stats:
 
-# **streamlit**
+- Strength (0-99)
 
-# **pandas**
+- Dexterity (0-99)
 
-# **Installation:**
+- Intelligence (0-99)
 
-# **Clone repository: git clone**
+- Faith (0-99)
 
-# 
+- Will display best weapon of choice and then the top 10 weapons to use based on your stats in the game.
 
-# **Navigate into project directory: cd ds1-weapon-calculator**
+- Crystal weapons may seem too strong however weapons in game have durability that can be repaired if crystal infused, durability is lowered and cannot be repaired when durability hits 0 weapon is useless.
 
-# 
+## Project Structure:
 
-# **Ensure weapons.json, infusions.json sits in the data folder.**
+- calculator.py: main script
 
-# 
+- weapons.json: weapon data used by the script
 
-# **Run install of external libraries**
+- infusions.json: infusion data used by script
 
-# **pip install -r requirements.txt**
+- README.md: this file
 
-# **Run the web app:**
+## Technical Challenges:
+- Simulating Dark Souls stat scaling and soft caps
 
-# **streamlit run core/streamlit\_app.py**
+- Handling split elemental damage calculations
 
-# **Usage:**
+- Supporting unique and standard weapon upgrade paths
 
-# **Inside file: 'streamlit\_app.py' run the webapp using "streamlit run streamlit\_app.py" in terminal**
+- Dynamically ranking weapons based on build stats
 
-# 
+- Managing infusion compatibility restrictions
 
-# **Streamlit\_app.py reads from calculator.py inside the core folder**
+## Future improvements
+- Add LICENSE
 
-# 
+- Notes & tips
 
-# **The webapp will open up and ask for your build or stats:**
+- Keep Infusion objects immutable or deepcopy them when assigning to a weapon to avoid shared-state bugs.
 
-# 
+- Fix the Faith prompt formatting and unify input messages.
 
-# **Strength (0-99)**
+- Individually change all weapon scaling to perfectly match in-game code. Some weapons are inaccurate within 5% + or - for now scaling only changes based on hitting max level.
 
-# 
+- Fix infusions damage to perfectly match in-game code. Some weapons are inaccurate within 5% + or -
 
-# **Dexterity (0-99)**
-
-# 
-
-# **Intelligence (0-99)**
-
-# 
-
-# **Faith (0-99)**
-
-# 
-
-# **Will display best weapon of choice and then the top 10 weapons to use based on your stats in the game.**
-
-# 
-
-# **Crystal weapons may seem too strong however weapons in game have durability that can be repaired if crystal infused, durability is lowered and cannot be repaired when durability hits 0 weapon is useless.**
-
-# 
-
-# **Project Structure:**
-
-# **calculator.py: main script**
-
-# 
-
-# **weapons.json: weapon data used by the script**
-
-# 
-
-# **infusions.json: infusion data used by script**
-
-# 
-
-# **README.md: this file**
-
-# 
-
-# **Technical Challenges:**
-
-# **Simulating Dark Souls stat scaling and soft caps**
-
-# 
-
-# **Handling split elemental damage calculations**
-
-# 
-
-# **Supporting unique and standard weapon upgrade paths**
-
-# 
-
-# **Dynamically ranking weapons based on build stats**
-
-# 
-
-# **Managing infusion compatibility restrictions**
-
-# 
-
-# **Future improvements**
-
-# **Add LICENSE**
-
-# 
-
-# **Notes \& tips**
-
-# 
-
-# **Keep Infusion objects immutable or deepcopy them when assigning to a weapon to avoid shared-state bugs.**
-
-# 
-
-# **Fix the Faith prompt formatting and unify input messages.**
-
-# 
-
-# **Individually change all weapon scaling to perfectly match in-game code. Some weapons are inaccurate within 5% + or - for now scaling only changes based on hitting max level.**
-
-# 
-
-# **Fix infusions damage to perfectly match in-game code. Some weapons are inaccurate within 5% + or -**
-
+- Quality weapons may be slightly overtuned at high levels due to generalized scaling formulas. Main reason to change all scaling changes individually.
 # 
 
 # **Quality weapons may be slightly overtuned at high levels due to generalized scaling formulas. Main reason to change all scaling changes individually.**
