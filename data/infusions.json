@@ -1,0 +1,51 @@
+[
+  {
+    "name": "lightning",
+    "base_multiplier": 0.68,
+    "add_damage": 100,
+    "scaling_override": {"str": null, "dex": null, "int": null, "fth": null}
+  },
+  {
+    "name": "magic",
+    "base_multiplier": 0.68,
+    "scaling_override": {"str": null, "dex": null, "int": "C", "fth": null}
+  },
+  {
+    "name": "fire",
+    "base_multiplier": 0.68,
+    "add_damage": 80,
+    "scaling_override": {"int": "D", "fth": "D"}
+  },
+  {
+    "name": "Raw",
+    "base_multiplier": 1.25,
+    "scaling_override": {"str": null, "dex": null, "int": null, "fth": null}
+  },
+  {
+    "name": "Crystal",
+    "base_multiplier": 1.5
+  },
+  {
+    "name": "Enchanted",
+    "base_multiplier": 0.68,
+    "scaling_override": {"int": "S", "fth": null}
+  },
+  {
+    "name": "Divine",
+    "base_multiplier": 0.68,
+    "add_damage": 60,
+    "scaling_override": {"int": null, "fth": "S"}
+  },
+  {
+    "name": "Occult",
+    "base_multiplier": 0.68,
+    "add_damage": 100,
+    "scaling_override": {"int": null, "fth": "B"}
+  },
+  {
+    "name": "Chaos",
+    "base_multiplier": 0.60,
+    "add_damage": 120,
+    "scaling_override": {"int": "E", "fth": "E"}
+  }
+]

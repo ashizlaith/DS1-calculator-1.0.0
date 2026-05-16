@@ -1,0 +1,866 @@
+[
+    {
+        "id": "longsword",
+        "name": "Longsword",
+        "base_dmg": { "physical": 80 },
+        "scaling": { "str": "C", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "Straight Sword",
+        "requirements": { "str": 10, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "shortsword",
+        "name": "Shortsword",
+        "base_dmg": { "physical": 78 },
+        "scaling": { "str": "D", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "Straight Sword",
+        "requirements": { "str": 8, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "broadsword",
+        "name": "Broadsword",
+        "base_dmg": { "physical": 82 },
+        "scaling": { "str": "C", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "Straight Sword",
+        "requirements": { "str": 10, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "balder_side_sword",
+        "name": "Balder Side Sword",
+        "base_dmg": { "physical": 80 },
+        "scaling": { "str": "E", "dex": "B", "int": null, "fth": null },
+        "weapon_type": "Straight Sword",
+        "requirements": { "str": 10, "dex": 14, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "sunlight_straight_sword",
+        "name": "Sunlight Straight Sword",
+        "base_dmg": { "physical": 82 },
+        "scaling": { "str": "D", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "Straight Sword",
+        "requirements": { "str": 12, "dex": 12, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "darksword",
+        "name": "Darksword",
+        "base_dmg": { "physical": 82 },
+        "scaling": { "str": "C", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "Straight Sword",
+        "requirements": { "str": 16, "dex": 16, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "barbed_straight_sword",
+        "name": "Barbed straight sword",
+        "base_dmg": { "physical": 80 },
+        "scaling": { "str": "D", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "Straight Sword",
+        "requirements": { "str": 10, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "crystal_knight_straight_sword",
+        "name": "Crystal Knight Straight Sword",
+        "base_dmg": { "physical": 145 },
+        "scaling": { "str": "C", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "Straight Sword",
+        "requirements": { "str": 16, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "silver_knight_straight_sword",
+        "name": "Silver Knight Straight Sword",
+        "base_dmg": { "physical": 175 },
+        "scaling": { "str": "E", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 16, "dex": 22, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "astoras_straight_sword",
+        "name": "Astora's Straight sword",
+        "base_dmg": { "physical": 80, "magic": 80 },
+        "scaling": { "str": "D", "dex": "C", "int": null, "fth": "C" },
+        "weapon_type": "unique",
+        "requirements": { "str": 10, "dex": 10, "int": 0, "fth": 14 }
+    },
+    {
+        "id": "drake_sword",
+        "name": "Drake Sword",
+        "base_dmg": { "physical": 200 },
+        "scaling": { "str": null, "dex": null, "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 16, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "broken_straight_sword",
+        "name": "Broken Straight Sword",
+        "base_dmg": { "physical": 40 },
+        "scaling": { "str": "D", "dex": "D", "int": null, "fth": null },
+        "weapon_type": "Straight Sword",
+        "requirements": { "str": 8, "dex": 8, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "straight_sword_hilt",
+        "name": "Straight Sword Hilt",
+        "base_dmg": { "physical": 20 },
+        "scaling": { "str": "E", "dex": "E", "int": null, "fth": null },
+        "weapon_type": "Straight Sword",
+        "requirements": { "str": 6, "dex": 6, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "dagger",
+        "name": "Dagger",
+        "base_dmg": { "physical": 56 },
+        "scaling": { "str": "E", "dex": "B", "int": null, "fth": null },
+        "weapon_type": "Dagger",
+        "requirements": { "str": 5, "dex": 8, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "parrying_dagger",
+        "name": "Parrying Dagger",
+        "base_dmg": { "physical": 56 },
+        "scaling": { "str": "E", "dex": "B", "int": null, "fth": null },
+        "weapon_type": "Dagger",
+        "requirements": { "str": 5, "dex": 14, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "bandits_knife",
+        "name": "Bandit's Knife",
+        "base_dmg": { "physical": 56 },
+        "scaling": { "str": "E", "dex": "B", "int": null, "fth": null },
+        "weapon_type": "Dagger",
+        "requirements": { "str": 6, "dex": 12, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "ghost_blade",
+        "name": "Ghost Blade",
+        "base_dmg": { "physical": 110 },
+        "scaling": { "str": "E", "dex": null, "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 5, "dex": 0, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "dark_silver_tracer",
+        "name": "Dark Silver Tracer",
+        "base_dmg": { "physical": 75 },
+        "scaling": { "str": "E", "dex": "S", "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 6, "dex": 25, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "priscillas_dagger",
+        "name": "Priscilla's Dagger",
+        "base_dmg": { "physical": 80 },
+        "scaling": { "str": null, "dex": "A", "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 6, "dex": 20, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "abyss_greatsword",
+        "name": "Abyss Greatsword",
+        "base_dmg": { "physical": 160 },
+        "scaling": { "str": "C", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 22, "dex": 18, "int": 18, "fth": 18 }
+    },
+    {
+        "id": "cursed_greatsword_of_artorias",
+        "name": "Greatsword of Artorias(Cursed)",
+        "base_dmg": { "physical": 158 },
+        "scaling": { "str": "C", "dex": "C", "int": "C", "fth": "C" },
+        "weapon_type": "unique",
+        "requirements": { "str": 24, "dex": 18, "int": 18, "fth": 18 }
+    },
+    {
+        "id": "greatsword_of_artorias",
+        "name": "Greatsword of Artorias",
+        "base_dmg": { "physical": 120, "magic": 85 },
+        "scaling": { "str": "C", "dex": "C", "int": "B", "fth": "B" },
+        "weapon_type": "unique",
+        "requirements": { "str": 24, "dex": 18, "int": 20, "fth": 20 }
+    },
+    {
+        "id": "great_lord_greatsword",
+        "name": "Great Lord Greatsword",
+        "base_dmg": { "physical": 231 },
+        "scaling": { "str": "D", "dex": "D", "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 20, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "bastard_sword",
+        "name": "Bastard Sword",
+        "base_dmg": { "physical": 105 },
+        "scaling": { "str": "C", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "Greatsword",
+        "requirements": { "str": 16, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "claymore",
+        "name": "Claymore",
+        "base_dmg": { "physical": 103 },
+        "scaling": { "str": "C", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "Greatsword",
+        "requirements": { "str": 16, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "man_serpent_greatsword",
+        "name": "Man-Serpent Greatsword",
+        "base_dmg": { "physical": 110 },
+        "scaling": { "str": "B", "dex": null, "int": null, "fth": null },
+        "weapon_type": "Greatsword",
+        "requirements": { "str": 24, "dex": 0, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "flamberge",
+        "name": "Flamberge",
+        "base_dmg": { "physical": 100 },
+        "scaling": { "str": "D", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "Greatsword",
+        "requirements": { "str": 16, "dex": 14, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "crystal_greatsword",
+        "name": "Crystal Greatsword",
+        "base_dmg": { "physical": 180 },
+        "scaling": { "str": "C", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "Greatsword",
+        "requirements": { "str": 20, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "stone_greatsword",
+        "name": "Stone Greatsword",
+        "base_dmg": { "physical": 148, "magic": 100 },
+        "scaling": { "str": "C", "dex": "C", "int": "E", "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 40, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "black_knight_greatsword",
+        "name": "Black Knight Greatsword",
+        "base_dmg": { "physical": 220 },
+        "scaling": { "str": "C", "dex": null, "int": null, "fth": null },
+        "weapon_type": "unique",    
+        "requirements": { "str": 20, "dex": 18, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "moonlight_greatsword",
+        "name": "Moonlight Greatsword",
+        "base_dmg": { "physical": 0, "magic": 132 },
+        "scaling": { "str": null, "dex": null, "int": "A", "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 16, "dex": 10, "int": 28, "fth": 0 }
+    },
+    {
+        "id": "obsidian_greatsword",
+        "name": "Obsidian Greatsword",
+        "base_dmg": { "physical": 320 },
+        "scaling": { "str": null, "dex": null, "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 20, "dex": 16, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "greatsword",
+        "name": "greatsword",
+        "base_dmg": { "physical": 130 },
+        "scaling": { "str": "C", "dex": "D", "int": null, "fth": null },
+        "weapon_type": "Ultra Greatsword",
+        "requirements": { "str": 28, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "zweihander",
+        "name": "Zweihander",
+        "base_dmg": { "physical": 130 },
+        "scaling": { "str": "C", "dex": "D", "int": null, "fth": null },
+        "weapon_type": "Ultra Greatsword",
+        "requirements": { "str": 24, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "demon_great_machete",
+        "name": "Demon Great Machete",
+        "base_dmg": { "physical": 133 },
+        "scaling": { "str": "B", "dex": null, "int": null, "fth": null },
+        "weapon_type": "Ultra Greatsword",
+        "requirements": { "str": 40, "dex": 0, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "black_knight_ultra_greatsword",
+        "name": "Black Knight Ultra Greatsword",
+        "base_dmg": { "physical": 220 },
+        "scaling": { "str": "B", "dex": null, "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 38, "dex": 18, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "dragon_greatsword",
+        "name": "Dragon Greatsword",
+        "base_dmg": { "physical": 390 },
+        "scaling": { "str": null, "dex": null, "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 50, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "scimitar",
+        "name": "Scimitar",
+        "base_dmg": { "physical": 80 },
+        "scaling": { "str": "E", "dex": "A", "int": null, "fth": null },
+        "weapon_type": "Curved Sword",
+        "requirements": { "str": 7, "dex": 13, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "quelaags_furysword",
+        "name": "Quelaag's Furysword",
+        "base_dmg": { "physical": 60, "fire": 120, "lightning": 0 },
+        "scaling": { "str": "E", "dex": "B", "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 11, "dex": 13, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "falchion",
+        "name": "Falchion",
+        "base_dmg": { "physical": 82 },
+        "scaling": { "str": "E", "dex": "B", "int": null, "fth": null },
+        "weapon_type": "Curved Sword",
+        "requirements": { "str": 9, "dex": 13, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "shotel",
+        "name": "Shotel",
+        "base_dmg": { "physical": 82 },
+        "scaling": { "str": "E", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "Curved Sword",
+        "requirements": { "str": 9, "dex": 14, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "painting_guardian_sword",
+        "name": "Painting Guardian Sword",
+        "base_dmg": { "physical": 76 },
+        "scaling": { "str": "E", "dex": "A", "int": null, "fth": null },
+        "weapon_type": "Curved Sword",
+        "requirements": { "str": 7, "dex": 20, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "jagged_ghost_blade",
+        "name": "Jagged Ghost Blade",
+        "base_dmg": { "physical": 155 },
+        "scaling": { "str": "E", "dex": null, "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 7, "dex": 0, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "gold_tracer",
+        "name": "Gold Tracer",
+        "base_dmg": { "physical": 130 },
+        "scaling": { "str": "E", "dex": "A", "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 9, "dex": 25, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "uchigatana",
+        "name": "Uchigatana",
+        "base_dmg": { "physical": 90 },
+        "scaling": { "str": null, "dex": "B", "int": null, "fth": null },
+        "weapon_type": "Katana",
+        "requirements": { "str": 14, "dex": 14, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "chaos_blade",
+        "name": "Chaos Blade",
+        "base_dmg": { "physical": 133 },
+        "scaling": { "str": null, "dex": "B", "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 16, "dex": 14, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "iaito",
+        "name": "Iaito",
+        "base_dmg": { "physical": 88 },
+        "scaling": { "str": null, "dex": "B", "int": null, "fth": null },
+        "weapon_type": "Katana",
+        "requirements": { "str": 14, "dex": 20, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "washing_pole",
+        "name": "Washing Pole",
+        "base_dmg": { "physical": 90 },
+        "scaling": { "str": "D", "dex": "D", "int": null, "fth": null },
+        "weapon_type": "Katana",
+        "requirements": { "str": 20, "dex": 16, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "murakumo",
+        "name": "Murakumo",
+        "base_dmg": { "physical": 113 },
+        "scaling": { "str": "E", "dex": "B", "int": null, "fth": null },
+        "weapon_type": "Curved Greatsword",
+        "requirements": { "str": 28, "dex": 13, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "server",
+        "name": "Server",
+        "base_dmg": { "physical": 80 },
+        "scaling": { "str": "E", "dex": "B", "int": null, "fth": null },
+        "weapon_type": "Curved Greatsword",
+        "requirements": { "str": 24, "dex": 13, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "gravelord_sword",
+        "name": "Gravelord Sword",
+        "base_dmg": { "physical": 265 },
+        "scaling": { "str": "E", "dex": null, "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 24, "dex": 13, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "mailbreaker",
+        "name": "Mail Breaker",
+        "base_dmg": { "physical": 57 },
+        "scaling": { "str": "D", "dex": "D", "int": null, "fth": null },
+        "weapon_type": "Thrusting Sword",
+        "requirements": { "str": 5, "dex": 12, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "rapier",
+        "name": "Rapier",
+        "base_dmg": { "physical": 73 },
+        "scaling": { "str": "D", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "Thrusting Sword",
+        "requirements": { "str": 7, "dex": 12, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "estoc",
+        "name": "Estoc",
+        "base_dmg": { "physical": 75 },
+        "scaling": { "str": "D", "dex": "B", "int": null, "fth": null },
+        "weapon_type": "Thrusting Sword",
+        "requirements": { "str": 10, "dex": 12, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "ricards_rapier",
+        "name": "Ricard's Rapier",
+        "base_dmg": { "physical": 70 },
+        "scaling": { "str": "E", "dex": "B", "int": null, "fth": null },
+        "weapon_type": "Thrusting Sword",
+        "requirements": { "str": 8, "dex": 20, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "velkas_rapier",
+        "name": "Velka's Rapier",
+        "base_dmg": { "physical": 62, "magic": 104 },
+        "scaling": { "str": "E", "dex": "C", "int": "B", "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 8, "dex": 16, "int": 16, "fth": 0 }
+    },
+    {
+        "id": "hand_axe",
+        "name": "Hand Axe",
+        "base_dmg": { "physical": 80 },
+        "scaling": { "str": "C", "dex": "D", "int": null, "fth": null },
+        "weapon_type": "Axe",
+        "requirements": { "str": 8, "dex": 8, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "battle_axe",
+        "name": "Battle Axe",
+        "base_dmg": { "physical": 95 },
+        "scaling": { "str": "C", "dex": "D", "int": null, "fth": null },
+        "weapon_type": "Axe",
+        "requirements": { "str": 12, "dex": 8, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "golem_axe",
+        "name": "Golem Axe",
+        "base_dmg": { "physical": 155 },
+        "scaling": { "str": "C", "dex": "E", "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 36, "dex": 8, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "butcher_knife",
+        "name": "Butcher Knife",
+        "base_dmg": { "physical": 90 },
+        "scaling": { "str": "B", "dex": null, "int": null, "fth": null },
+        "weapon_type": "Axe",
+        "requirements": { "str": 24, "dex": 0, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "gargoyle_tail_axe",
+        "name": "Gargoyle Tail Axe",
+        "base_dmg": { "physical": 93 },
+        "scaling": { "str": "D", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "Axe",
+        "requirements": { "str": 14, "dex": 14, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "crescent_axe",
+        "name": "Crescent Axe",
+        "base_dmg": { "physical": 115, "magic": 115 },
+        "scaling": { "str": "B", "dex": null, "int": null, "fth": "B" },
+        "weapon_type": "unique",
+        "requirements": { "str": 18, "dex": 12, "int": 0, "fth": 16 }
+    },
+    {
+        "id": "greataxe",
+        "name": "Greataxe",
+        "base_dmg": { "physical": 150 },
+        "scaling": { "str": "C", "dex": null, "int": null, "fth": null },
+        "weapon_type": "Great Axe",
+        "requirements": { "str": 32, "dex": 8, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "demons_greataxe",
+        "name": "Demon's Greataxe",
+        "base_dmg": { "physical": 114 },
+        "scaling": { "str": "S", "dex": null, "int": null, "fth": null },
+        "weapon_type": "Great Axe",
+        "requirements": { "str": 46, "dex": 0, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "stone_greataxe",
+        "name": "Stone Greataxe",
+        "base_dmg": { "physical": 190 },
+        "scaling": { "str": "B", "dex": "E", "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 48, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "black_knight_greataxe",
+        "name": "Black Knight Greataxe",
+        "base_dmg": { "physical": 229 },
+        "scaling": { "str": "B", "dex": null, "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 36, "dex": 18, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "dragon_king_greataxe",
+        "name": "Dragon King Greataxe",
+        "base_dmg": { "physical": 380 },
+        "scaling": { "str": null, "dex": null, "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 50, "dex": 8, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "club",
+        "name": "Club",
+        "base_dmg": { "physical": 87 },
+        "scaling": { "str": "A", "dex": null, "int": null, "fth": null },
+        "weapon_type": "Hammer",
+        "requirements": { "str": 10, "dex": 0, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "reinforced_club",
+        "name": "Reinforced Club",
+        "base_dmg": { "physical": 97 },
+        "scaling": { "str": "C", "dex": null, "int": null, "fth": null },
+        "weapon_type": "Hammer",
+        "requirements": { "str": 12, "dex": 0, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "blacksmith_giant_hammer",
+        "name": "Blacksmith Giant Hammer",
+        "base_dmg": { "physical": 120 },
+        "scaling": { "str": "D", "dex": null, "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 16, "dex": 0, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "mace",
+        "name": "Mace",
+        "base_dmg": { "physical": 91 },
+        "scaling": { "str": "B", "dex": null, "int": null, "fth": null },
+        "weapon_type": "Hammer",
+        "requirements": { "str": 12, "dex": 0, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "morning_star",
+        "name": "Morning Star",
+        "base_dmg": { "physical": 83 },
+        "scaling": { "str": "C", "dex": null, "int": null, "fth": null },
+        "weapon_type": "Hammer",
+        "requirements": { "str": 11, "dex": 0, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "warpick",
+        "name": "Warpick",
+        "base_dmg": { "physical": 91 },
+        "scaling": { "str": "C", "dex": "D", "int": null, "fth": null },
+        "weapon_type": "Hammer",
+        "requirements": { "str": 11, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "pickaxe",
+        "name": "Pickaxe",
+        "base_dmg": { "physical": 89 },
+        "scaling": { "str": "B", "dex": null, "int": null, "fth": null },
+        "weapon_type": "Hammer",
+        "requirements": { "str": 14, "dex": 0, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "blacksmith_hammer",
+        "name": "Blacksmith Hammer",
+        "base_dmg": { "physical": 87 },
+        "scaling": { "str": "C", "dex": null, "int": null, "fth": null },
+        "weapon_type": "Hammer",
+        "requirements": { "str": 14, "dex": 0, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "hammer_of_vamos",
+        "name": "Hammer of Vamos",
+        "base_dmg": { "physical": 105 },
+        "scaling": { "str": "C", "dex": null, "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 14, "dex": 0, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "smoughs_hammer",
+        "name": "Smough's Hammer",
+        "base_dmg": { "physical": 300 },
+        "scaling": { "str": "D", "dex": null, "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 58, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "large_club",
+        "name": "Large Club",
+        "base_dmg": { "physical": 120 },
+        "scaling": { "str": "A", "dex": null, "int": null, "fth": null },
+        "weapon_type": "Great Hammer",
+        "requirements": { "str": 26, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "great_club",
+        "name": "Great Club",
+        "base_dmg": { "physical": 135 },
+        "scaling": { "str": "B", "dex": null, "int": null, "fth": null },
+        "weapon_type": "Great Hammer",
+        "requirements": { "str": 28, "dex": 0, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "demons_great_hammer",
+        "name": "Demon's Great Hammer",
+        "base_dmg": { "physical": 138 },
+        "scaling": { "str": "B", "dex": null, "int": null, "fth": null },
+        "weapon_type": "Great Hammer",
+        "requirements": { "str": 46, "dex": 0, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "grant",
+        "name": "Grant",
+        "base_dmg": { "physical": 130, "lightning": 130 },
+        "scaling": { "str": "B", "dex": null, "int": null, "fth": "A" },
+        "weapon_type": "unique",
+        "requirements": { "str": 50, "dex": 10, "int": 0, "fth": 30 }
+    },
+    {
+        "id": "dragons_tooth",
+        "name": "Dragon's Tooth",
+        "base_dmg": { "physical": 290 },
+        "scaling": { "str": "D", "dex": null, "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 40, "dex": 0, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "dragon_bone_fist",
+        "name": "Dragon Bone Fist",
+        "base_dmg": { "physical": 95 },
+        "scaling": { "str": "A", "dex": null, "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 20, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "caestus",
+        "name": "Caestus",
+        "base_dmg": { "physical": 66 },
+        "scaling": { "str": "C", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "Fist",
+        "requirements": { "str": 5, "dex": 8, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "claws",
+        "name": "Claws",
+        "base_dmg": { "physical": 72 },
+        "scaling": { "str": "E", "dex": "B", "int": null, "fth": null },
+        "weapon_type": "Fist",
+        "requirements": { "str": 6, "dex": 14, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "dark_hand",
+        "name": "Dark Hand",
+        "base_dmg": { "physical": 200 },
+        "scaling": { "str": null, "dex": null, "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 0, "dex": 0, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "spear",
+        "name": "Spear",
+        "base_dmg": { "physical": 80 },
+        "scaling": { "str": "D", "dex": "D", "int": null, "fth": null },
+        "weapon_type": "Spear",
+        "requirements": { "str": 11, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "winged_spear",
+        "name": "Winged Spear",
+        "base_dmg": { "physical": 86 },
+        "scaling": { "str": "E", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "Spear",
+        "requirements": { "str": 13, "dex": 15, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "partizan",
+        "name": "Partizan",
+        "base_dmg": { "physical": 80 },
+        "scaling": { "str": "D", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "Spear",
+        "requirements": { "str": 13, "dex": 12, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "four_pronged_plow",
+        "name": "Four Pronged Plow",
+        "base_dmg": { "physical": 75 },
+        "scaling": { "str": "D", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "Spear",
+        "requirements": { "str": 15, "dex": 12, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "dragonslayer_spear",
+        "name": "Dragonslayer Spear",
+        "base_dmg": { "physical": 90, "lightning": 100 },
+        "scaling": { "str": "C", "dex": "B", "int": null, "fth": "B" },
+        "weapon_type": "unique",
+        "requirements": { "str": 24, "dex": 24, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "moonlight_butterfly_horn",
+        "name": "Moonlight Butterfly Horn",
+        "base_dmg": { "physical": 0, "magic": 110 },
+        "scaling": { "str": null, "dex": null, "int": "B", "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 12, "dex": 0, "int": 14, "fth": 0 }
+    },
+    {
+        "id": "pike",
+        "name": "Pike",
+        "base_dmg": { "physical": 86 },
+        "scaling": { "str": "D", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "Spear",
+        "requirements": { "str": 24, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "channeller_trident",
+        "name": "Channeler's Trident",
+        "base_dmg": { "physical": 70, "magic": 104 },
+        "scaling": { "str": "E", "dex": "C", "int": "B", "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 16, "dex": 16, "int": 24, "fth": 0 }
+    },
+    {
+        "id": "demons_spear",
+        "name": "Demon's Spear",
+        "base_dmg": { "physical": 100, "lightning": 120},
+        "scaling": { "str": "C", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 24, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "silver_knight_spear",
+        "name": "Silver Knight Spear",
+        "base_dmg": { "physical": 155, "lightning": 120},
+        "scaling": { "str": "E", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 24, "dex": 10, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "halberd",
+        "name": "Halberd",
+        "base_dmg": { "physical": 110 },
+        "scaling": { "str": "D", "dex": "D", "int": null, "fth": null },
+        "weapon_type": "Halberd",
+        "requirements": { "str": 16, "dex": 12, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "lifehunt_scythe",
+        "name": "Lifehunt Scythe",
+        "base_dmg": { "physical": 165 },
+        "scaling": { "str": "E", "dex": "B", "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 16, "dex": 14, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "lucerne",
+        "name": "Lucerne",
+        "base_dmg": { "physical": 110 },
+        "scaling": { "str": "D", "dex": "D", "int": null, "fth": null },
+        "weapon_type": "Halberd",
+        "requirements": { "str": 15, "dex": 12, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "scythe",
+        "name": "Scythe",
+        "base_dmg": { "physical": 110 },
+        "scaling": { "str": "E", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "Halberd",
+        "requirements": { "str": 14, "dex": 12, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "gargoyle_halberd",
+        "name": "Gargoyle Halberd",
+        "base_dmg": { "physical": 115 },
+        "scaling": { "str": "D", "dex": "D", "int": null, "fth": null },
+        "weapon_type": "Halberd",
+        "requirements": { "str": 16, "dex": 12, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "giants_halberd",
+        "name": "Giant's Halberd",
+        "base_dmg": { "physical": 110, "fire": 0, "lightning": 135 },
+        "scaling": { "str": "D", "dex": "D", "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 36, "dex": 12, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "titanite_catch_pole",
+        "name": "Titanite Catch Pole",
+        "base_dmg": { "physical": 120, "magic": 145 },
+        "scaling": { "str": "D", "dex": "D", "int": "D", "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 16, "dex": 14, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "black_knight_halberd",
+        "name": "Black Knight Halberd",
+        "base_dmg": { "physical": 245 },
+        "scaling": { "str": "D", "dex": null, "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 32, "dex": 18, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "great_scythe",
+        "name": "Great Scythe",
+        "base_dmg": { "physical": 100 },
+        "scaling": { "str": "E", "dex": "B", "int": null, "fth": null },
+        "weapon_type": "Halberd",
+        "requirements": { "str": 14, "dex": 14, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "whip",
+        "name": "Whip",
+        "base_dmg": { "physical": 80 },
+        "scaling": { "str": null, "dex": "B", "int": null, "fth": null },
+        "weapon_type": "Whip",
+        "requirements": { "str": 7, "dex": 14, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "notched_whip",
+        "name": "Notched Whip",
+        "base_dmg": { "physical": 76 },
+        "scaling": { "str": "E", "dex": "B", "int": null, "fth": null },
+        "weapon_type": "Whip",
+        "requirements": { "str": 8, "dex": 16, "int": 0, "fth": 0 }
+    },
+    {
+        "id": "guardian_tail",
+        "name": "Guardian Tail",
+        "base_dmg": { "physical": 84 },
+        "scaling": { "str": "E", "dex": "C", "int": null, "fth": null },
+        "weapon_type": "unique",
+        "requirements": { "str": 15, "dex": 10, "int": 0, "fth": 0 }
+    }
+]                 
